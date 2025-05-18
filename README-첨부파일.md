@@ -10,3 +10,7 @@
 ![1팀 시스템 아키텍처 drawio](https://github.com/user-attachments/assets/81885197-9182-4919-9d37-378862333afc)
 ![로고 앰블럼](https://github.com/user-attachments/assets/728096de-24af-4243-8910-eade5af71688)
 ![서비스 소개](https://github.com/user-attachments/assets/d93c8050-f470-429f-af57-3d8387fc6be6)
+
+
+![Screenshot 2025-05-19 at 08 27 30](https://github.com/user-attachments/assets/69461828-0884-4a47-baf4-7689640d1603)
+
