@@ -20,6 +20,14 @@
 ![사이드바채팅_최종](https://github.com/user-attachments/assets/b0169ea9-bb71-496e-af5f-e9f87278ba6b)
 
 
+
+
+![게시글_상세검색](https://github.com/user-attachments/assets/5af94602-a9e3-4aab-a45c-cd3280a513f6)
+![메인페이지_천천히_스크롤](https://github.com/user-attachments/assets/aa4db04a-1413-49d3-afb2-f16e3dc7d6ec)
+![상세검색기능](https://github.com/user-attachments/assets/33313d08-9be5-4659-9921-8ccdb8eec903)
+
+
+
 ## 상세페이지
 
 ### 텐-상세페이지-채팅방입장
