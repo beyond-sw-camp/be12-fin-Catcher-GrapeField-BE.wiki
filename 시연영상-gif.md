@@ -3,7 +3,8 @@
 ![Screenshot 2025-05-19 at 07 53 24](https://github.com/user-attachments/assets/c654e568-b9cc-41cf-bf2e-5588bb59b34a)
 ![Screenshot 2025-05-19 at 07 53 20](https://github.com/user-attachments/assets/01190991-bbf7-4133-b0c4-cbecf42f5265)
 
-
+### 비밀번호 변경
+![비밀번호변경](https://github.com/user-attachments/assets/1c7666bf-3b19-4bd8-af5d-44461554e198)
 
 
 
