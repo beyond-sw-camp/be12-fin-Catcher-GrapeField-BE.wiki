@@ -62,6 +62,10 @@
 ### 채팅 3명 동시 접속-메세지-하트
 ![채팅 3명 동시 접속-메세지-하트](https://github.com/user-attachments/assets/293cb264-c332-4d56-b79c-19b18eee12b5)
 
+### 하이라이트 발생
+![하이라이트_발생](https://github.com/user-attachments/assets/c8cfe59a-7d1e-4e3d-a684-2f35682c872d)
+
+
 ### 하이라이트 스크롤 
 ![하이라이트_부드럽스크롤(넓은화면)](https://github.com/user-attachments/assets/b262264d-d8e5-4360-8dbd-471d91ced707)
 
