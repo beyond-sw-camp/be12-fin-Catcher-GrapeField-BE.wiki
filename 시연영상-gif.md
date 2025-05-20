@@ -1,11 +1,17 @@
 ## 회원 기능
+
+### 로그인
 ![Screenshot 2025-05-19 at 07 57 54](https://github.com/user-attachments/assets/4e897751-257c-463b-a78a-919ccb6498bf)
+
+### 회원가입
 ![Screenshot 2025-05-19 at 07 53 24](https://github.com/user-attachments/assets/c654e568-b9cc-41cf-bf2e-5588bb59b34a)
 ![Screenshot 2025-05-19 at 07 53 20](https://github.com/user-attachments/assets/01190991-bbf7-4133-b0c4-cbecf42f5265)
 
+### 마이페이지
 
+![마이페이지](https://github.com/user-attachments/assets/ee4eb976-90db-4bd2-929b-7fdefc2cd31b)
 
-
+![내정보페이지](https://github.com/user-attachments/assets/cda77b53-9c09-464f-9186-f62f3e5f1aaf)
 
 
 ## 메인페이지
